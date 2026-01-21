@@ -1,0 +1,192 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+.homebody{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+/*second part css*/
+.secondpart{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+}
+.secondpart h2{
+    width: 70%;
+    text-align: center;
+    font-family: "Fredoka", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 450;
+    margin-top: 36px;
+    margin-bottom: 36px;
+    font-size: 36px;
+    color: #001c32;
+}
+/*Hero*/
+/* Slideshow container */
+.slideshow-container {
+    position: relative;
+    width: 100vw;  /* Full width of the viewport */
+    height: 100vh; /* Full height of the viewport */
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  /* Slides (keep them in the layout but hide with opacity) */
+  .mySlides {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0;   /* Start hidden */
+    transition: opacity 1.5s ease-in-out; /* Smooth fading transition */
+    z-index: 0; /* Make sure the slides are below other elements */
+  }
+  
+  /* Show the active slide */
+  .mySlides.active {
+    opacity: 1;  /* Show the active slide */
+    z-index: 1;  /* Bring it on top */
+  }
+  
+  /* Dark overlay using a pseudo-element on the slide */
+  .mySlides::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5); /* Adjust darkness */
+    z-index: 2;
+  }
+  
+  /* Image styling */
+  .mySlides img {
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    position: relative;
+    z-index: 0;
+  }
+  
+  /* Headers for the images */
+  .mySlides h2 {
+    position: absolute;
+    bottom: 50px;
+    left: 16px;
+    font-size: 24px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 8px;
+    border-radius: 5px;
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    z-index: 3; /* Above the overlay */
+}
+.medcore-h1{
+  position: absolute;
+  z-index: 100;
+  top: 50%;
+  left: 50%; /* Move right 50% of the parent's width */
+  transform: translate(-50%, -50%); /* Adjust to truly center the element */
+  font-size: 3rem; /* Adjust the font size as needed */
+  text-align: center;
+  color: white;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 450;
+  font-size: 4rem;
+}
+.medcore-p{
+    position:absolute;
+    z-index: 100;
+    top: 60%; /* Move down 50% of the parent's height */
+    left: 50%; /* Move right 50% of the parent's width */
+    transform: translate(-50%); /* Adjust to truly center the element */
+    text-align: center;
+    color: white;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 350;
+    font-size: 2rem;
+}
+
+/*i dont know how to seperate*/
+.third-part{
+  margin: 0 0 35px 0;
+  display: flex;
+  width: 80%;
+  justify-content: center;
+  align-items: center;
+}
+.word-content{
+  color: #001c32;
+}
+.word-content h3{
+  font-weight: 500;
+  font-size: xx-large;
+  margin-bottom: 15px;
+  text-align: center;
+}
+.word-content p{
+  font-size: x-large;
+  font-weight: 400;
+  text-align: justify;
+}
+.image-content img{
+   width: 300px;
+   padding-left: 15px;
+}
+
+@media screen and (max-width: 760px){
+    .third-part{
+        flex-direction: column;
+    }
+    .image-content img{
+        padding-top: 18px;
+        padding-left: 0;
+    }
+}
+
+/*get started*/
+.get-started-container{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 150px;
+}
+.get-started-container h2{
+  font-family: "Fredoka", sans-serif;
+  font-size: 36px;
+  font-weight: 450;
+  text-align: center;
+  padding-bottom: 50px;
+  padding-top: 50px;
+}
+.get-started-container button{
+  background-color: #001c32;
+  color: white;
+  border: 1px solid transparent;
+  border-radius: 1rem;
+  padding: 0.8rem 1.75rem;
+  font-size: large;
+  cursor: pointer;
+  line-height: 1.5;
+  font-weight: bold;
+}
+.get-started-container button:hover{
+  transform: scale(1.1);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}

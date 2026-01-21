@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign In - Med Core</title>
+    <link rel="icon" type="image/png" href="./Photos/logo.png">
+    <link rel="stylesheet" href="./Styles/loginpg.css" />
+    <!--Header & Footer CSS-->
+    <link rel="stylesheet" href="./Styles/hedder_footer.css" />
+  </head>
+
+  <body>
+    <!--Header-->
+    <div class="headercontainer">
+      <header class="">
+        <div class="">
+          <a href="./home.php" class="">
+            <img src="./Photos/logo.png" width="75px" />
+          </a>
+        </div>
+
+        <ul class="navbar" id="menu">
+          <li><a href="./home.php" class="">Home</a></li>
+          <li><a href="./Services.php" class="">Services</a></li>
+          <li><a href="./jobs.php" class="">Careers</a></li>
+          <li><a href="./about-us.php" class="">About Us</a></li>
+          <li><a href="./Contact Us.php" class="">Contact Us</a></li>
+        </ul>
+        
+        <img
+          src="./align-justify-svgrepo-com.svg"
+          height="35px"
+          class="headerdropdown"
+          id="dropdown"
+        />
+      </header>
+    </div>
+    <!--Header end-->
+
+    <div class="container">
+      <!-- Left side image-->
+      <div class="image-container">
+        <img src="./Photos/lo.jpeg" alt="Sign in image" />
+      </div>
+
+      <!-- Right side sign-in form -->
+      <div class="signin-container">
+        <h1>Welcome Back!</h1>
+        <p class="subtitle">Please sign in to your account</p>
+
+        <form class="signin-form" action="./login.php" method="POST">
+          <!-- Email -->
+          <div class="input-group">
+            <label for="email"> 📧 Email Address</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="example@mail.com"
+              required
+            />
+          </div>
+
+          <!-- Password -->
+          <div class="input-group">
+            <label for="password"> 🔐 Password</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="Enter your password"
+              required
+            />
+          </div>
+
+          <!-- Sign In Button -->
+
+          <button type="submit" class="signin-btn">Sign In</button>
+
+          <!-- Divider with alternative sign in options -->
+          <div class="divider">
+            <span>OR</span>
+          </div>
+
+          <!-- Sign Up option -->
+          <p class="signup-option">
+            Don't have an account? <a href="signup.html">Sign up here</a>
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <!--Footer-->
+    <div class="footercontainer">
+      <footer>
+        <img src="./Photos/logo.png" width="120px" class="footerlogo" />
+        <div class="">
+          <ul class="footermenu">
+            <li class=""><a href="./home.php" class="">Home</a></li>
+            <li class=""><a href="./Services.php" class="">Services</a></li>
+            <li class=""><a href="./jobs.php" class="">Careers</a></li>
+            <li class=""><a href="./about-us.php" class="">About Us</a></li>
+            <li class=""><a href="./Contact Us.php" class="">Contact Us</a></li>
+          </ul>
+        </div>
+      </footer>
+      <hr class="footerline" />
+      <div class="footerend">
+        <p class="allrights">© 2024 MED CORE. All rights reserved.</p>
+        <div class="footericons">
+          <a href="#" class="footericon">Privacy Policy</a>
+          <a href="./terms.html" class="footericon">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+    <!--Footer End-->
+    <script src="./Js/headerjs.js"></script>
+  </body>
+</html>

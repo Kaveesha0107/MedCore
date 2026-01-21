@@ -1,0 +1,199 @@
+/*header*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f1f2f6;
+    font-family: "Fredoka", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.headercontainer {
+    z-index: 1000;
+    position: absolute;
+    display: flex;
+    background-color: white;
+    padding: 5px 5px;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    top: 25px;
+    border-radius: 1rem;
+}
+header {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.navbar {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0px 10px;
+}
+.navbar a {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    text-decoration: none;
+    color: #646565;
+    font-size: 1rem;
+}
+.navbar a:hover{
+    color:white;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-color: #001c32;
+}
+.btn {
+    cursor: pointer;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    line-height: 1.5;
+}
+.btnlogin {
+    background-color: transparent;
+    border-color: #001c32;
+    color: #001c32;
+}
+.btnsignup {
+    background-color: #001c32;
+    color: white;
+    border-color: #001c32;
+}
+.btnlogin:hover{
+  transform: scale(1.1);
+}
+.btnsignup:hover{
+  transform: scale(1.1);
+}
+.navbar .active {
+    color:white;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background-color: #001c32;
+}
+hr {
+    margin-top: 6px;
+    flex-basis: 100%;
+}
+.headerdropdown {
+    display: none;
+    cursor: pointer;
+    margin-left: 7px;
+}
+#headerimg{
+    width: 75px;
+}
+
+@media screen and (max-width: 1000px) {
+    .navbar {
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        visibility: hidden;
+        transition: max-height 0.5s ease, opacity 0.5s ease, visibility 0.5s;
+        flex-direction: column;
+        position: absolute;
+        top: 90px;
+        right: 10px;
+        background-color: whitesmoke;
+        width: auto;
+        padding: 10px;
+        border-radius: 8px;
+        box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+        z-index: 1000;
+    }
+
+    .navbar.show {
+        max-height: 350px; /* Adjust to fit content */
+        opacity: 1;
+        visibility: visible;
+        transition: max-height 0.5s ease, opacity 0.5s ease, visibility 0.5s;
+    }
+
+    .navbar li {
+        text-align: left;
+        padding: 10px 20px;
+    }
+
+    .navbar li:hover {
+        background-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .headerdropdown {
+        display: flex;
+    }
+
+    .headbtn {
+        margin-left: auto;
+    }
+    #headerimg{
+        width: 60px;
+    }
+}
+
+.profile{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.main-content{
+    margin-top: 125PX;
+    display: flex;
+    width: 80%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bmical input {
+    width: 100%; /* Full width */
+    padding: 10px; /* Padding inside input */
+    margin: 10px 0; /* Margin between inputs */
+    border: 1px solid #ccc; /* Light gray border */
+    border-radius: 4px; /* Rounded corners */
+    font-size: 16px; /* Font size */
+}
+
+.bmical .btn {
+    background-color: #007BFF; /* Bootstrap primary color */
+    color: white; /* White text color */
+    padding: 10px; /* Padding inside button */
+    border: none; /* No border */
+    border-radius: 4px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    font-size: 16px; /* Font size */
+    transition: background-color 0.3s; /* Transition for hover effect */
+}
+
+.bmical .btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+/* Styles for results */
+#bmivalue {
+    margin-top: 20px; /* Space above the BMI value */
+    font-size: 24px; /* Larger font size for visibility */
+    font-weight: bold; /* Bold text */
+}
+
+#bmicat {
+    margin-top: 10px; /* Space above the category text */
+    font-size: 18px; /* Slightly larger font size */
+    color: #555; /* Dark gray text */
+}

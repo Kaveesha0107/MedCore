@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Sidebar Styles */
+.sidebar {
+    width: 250px;
+    background-color: #001c32;
+    height: 100vh;
+    position: fixed;
+    padding-top: 20px;
+    transition: all 0.3s ease;
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar-menu li {
+    margin: 15px 0;
+}
+
+.sidebar-menu a {
+    text-decoration: none;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    color: white;
+    padding: 10px 20px;
+    display: block;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu .active {
+    background-color: #0d6dfc;
+    border-radius: 8px;
+}
+
+.profile-section {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+}
+
+.profile-icon {
+    border: 2px solid #0099ff;
+    border-radius: 50%;
+}
+
+.logout {
+    background-color: #ff3131;
+    color: white;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 100px;
+        transition: all 0.3s ease;
+    }
+    .sidebar-menu a {
+        padding: 10px 10px;
+    }
+    .sidebar-menu a span {
+        display: none;
+    }
+    .profile-section {
+        display: flex;
+        flex-direction: column;
+        justify-content: left;
+        margin-left: 0px;
+        padding: 0;
+        left: 0;
+    }
+}
+
+/* Main Section */
+.mainsection {
+    margin-left: 250px;
+    margin-top: 10px;
+    padding: 30px;
+    width: calc(100% - 250px);
+    transition: margin-left 0.3s ease, width 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;  
+}
+
+.mainsection .section1 h1 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-family: 'Fredoka', sans-serif;
+    color: #333;
+}
+
+/* Registered patient count */
+.section2 h2 {
+    font-size: 20px;
+    color: #444;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+/* Search form styling */
+.section3 form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.section3 .search {
+    padding: 10px 20px;
+    background-color: #0d6dfc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: large;
+    margin-bottom: 15px;
+}
+
+/* Table styling */
+.user-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.user-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    text-align: left;
+}
+
+.user-table th, .user-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.user-table th {
+    background-color: #0d6dfc;
+    color: white;
+    text-transform: uppercase;
+}
+
+.user-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+.user-table td {
+    color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .section3 input[type="email"] {
+        width: 60%;
+    }
+
+    .section3 .search {
+        padding: 10px 15px;
+    }
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    max-width: 800px;
+    margin: 40px auto;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+}
+
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Button styles */
+.days button, .submitbtn {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Days row */
+.days {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap; /* Allow buttons to wrap to the next line */
+    gap: 10px; /* Add some spacing between buttons */
+}
+
+.days button {
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    flex-grow: 1; /* Make the buttons take equal space */
+    flex-basis: 120px; /* Define a minimum width for the buttons */
+    margin: 0 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.days button.active {
+    background-color: #007bff;
+    color: white;
+    border: 1px solid #007bff;
+}
+
+.days button:hover {
+    background-color: #e0e0e0;
+}
+
+.meal-details, .hidden{
+    display: none;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #333;
+}
+#ebtn{
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 0 5px;
+    background-color: rgb(255, 255, 0);
+    color: black;
+    border: 1px solid rgb(255, 255, 0);
+    text-decoration: none;
+}
+#dbtn{
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 0 5px;
+    background-color: rgb(233, 2, 2);
+    color: white;
+    border: 1px solid rgb(233, 2, 2);
+    cursor: pointer;
+    text-decoration: none;
+}
